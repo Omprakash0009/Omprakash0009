@@ -1,10 +1,13 @@
- <div align="center">
+
+<div align="center">
 
 # Hey, I'm Om Prakash 👋
 
 ### Data Analyst | PL-300 Certified | Power BI | SQL | Business Intelligence
 
 *Turning data into insights. Insights into better decisions.*
+
+<br/>
 
 <a href="https://github.com/Omprakash0009">
   <img src="https://komarev.com/ghpvc/?username=Omprakash0009&label=Profile%20Views&color=0e75b6&style=flat" />
@@ -43,11 +46,12 @@ I enjoy exploring datasets, identifying patterns, building interactive dashboard
 ## 💼 Professional Experience
 
 ### MedPlus Health Services Limited
+
 **Retail Operations Apprentice | February 2024 – March 2026**
 
-2 Years 2 Months | Three Roles
+<text>2 Years 2 Months | Three Roles</text>
 
-**1. Retail Team Leader**
+**1. Retail Team Leader**  
 *January 2026 – March 2026*
 
 - Coordinated daily store operations and supported a team of five members.
@@ -56,7 +60,7 @@ I enjoy exploring datasets, identifying patterns, building interactive dashboard
 - Ensured SOP compliance and smooth day-to-day store activities.
 - Handled customer concerns and supported operational issue resolution.
 
-**2. Retail Sales Executive**
+**2. Retail Sales Executive**  
 *January 2025 – December 2025*
 
 - Managed retail sales activities and assisted customers with product requirements.
@@ -65,7 +69,7 @@ I enjoy exploring datasets, identifying patterns, building interactive dashboard
 - Assisted with inventory checks, expiry tracking, and damaged stock management.
 - Supported merchandising and product display standards.
 
-**3. Store Cashier & Merchandising Operations**
+**3. Store Cashier & Merchandising Operations**  
 *February 2024 – December 2024*
 
 - Processed customer transactions through POS billing systems.
@@ -127,7 +131,9 @@ I enjoy exploring datasets, identifying patterns, building interactive dashboard
 
 **Key metrics explored:** $24.9M Revenue | $10.5M Profit | 25.3K Orders
 
-🔗 [Explore Project](https://github.com/Omprakash0009/AdventureWorks)
+🔗 [View Repository](https://github.com/Omprakash0009/AdventureWorks)
+
+---
 
 ### 2. Maven Cycles Sales Performance Dashboard
 
@@ -138,6 +144,10 @@ I enjoy exploring datasets, identifying patterns, building interactive dashboard
 - Explored product and customer performance.
 - Presented insights through KPI-driven dashboards.
 
+🔗 [View Maven Cycles Project](https://github.com/Omprakash0009)
+
+---
+
 ### 3. Maven Movies SQL Analytics
 
 **MySQL | SQL | Data Analysis**
@@ -147,6 +157,10 @@ I enjoy exploring datasets, identifying patterns, building interactive dashboard
 - Applied filtering, joins, aggregations, and analytical functions.
 - Extracted insights from movie-related business data.
 
+🔗 [View Maven Movies Project](https://github.com/Omprakash0009)
+
+---
+
 ### 4. AtliQ Hardware Sales & Finance Analysis
 
 **Power BI | Excel | DAX**
@@ -155,6 +169,8 @@ I enjoy exploring datasets, identifying patterns, building interactive dashboard
 - Developed reporting views for business performance.
 - Explored customer, product, and financial trends.
 - Used analytical measures to support decision-making.
+
+🔗 [View AtliQ Hardware Project](https://github.com/Omprakash0009)
 
 ---
 
@@ -201,4 +217,20 @@ I'm always interested in connecting with professionals, recruiters, analysts, an
 <p align="center">
 <a href="https://www.linkedin.com/in/om-prakash-cinenkanolu/">LinkedIn</a> •
 <a href="https://github.com/Omprakash0009">GitHub</a> •
-<a href="https://captainviz.com/developer/omprakash
+<a href="https://captainviz.com/developer/omprakash-cinenkanolu">Portfolio</a> •
+<a href="mailto:omprakashmudiraj09@gmail.com">Email</a>
+</p>
+
+<p align="center">
+📧 <b>omprakashmudiraj09@gmail.com</b><br/>
+📱 <b>+91 9392786831</b><br/>
+📍 Hyderabad, Telangana, India
+</p>
+
+<div align="center">
+
+### "Good decisions start with good data."
+
+⭐ Thanks for visiting my profile!
+
+</div>
