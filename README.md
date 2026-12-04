@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 # Hey, I'm Om Prakash 👋
 
@@ -7,16 +6,12 @@
 
 *Turning data into insights. Insights into better decisions.*
 
-<br/>
-
 <a href="https://github.com/Omprakash0009">
   <img src="https://komarev.com/ghpvc/?username=Omprakash0009&label=Profile%20Views&color=0e75b6&style=flat" />
 </a>
-
 <a href="https://www.linkedin.com/in/om-prakash-cinenkanolu/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" />
 </a>
-
 <a href="mailto:omprakashmudiraj09@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail&logoColor=white" />
 </a>
@@ -29,16 +24,57 @@
 
 I'm Om Prakash, a Data Analyst passionate about transforming raw data into meaningful insights that support smarter business decisions.
 
-My journey combines hands-on retail operations experience with analytical thinking and business intelligence skills. I enjoy exploring datasets, identifying patterns, building interactive dashboards, and translating numbers into clear business stories.
+My journey combines 2 years and 2 months of hands-on retail operations experience at MedPlus Health Services with analytical thinking and business intelligence skills. Having worked across three different operational roles, I developed practical experience in sales, billing, inventory management, reporting, customer service, and team coordination.
+
+I enjoy exploring datasets, identifying patterns, building interactive dashboards, and translating numbers into clear business stories.
 
 - 🎓 BBA – Retail Operations
 - 🏅 Microsoft Certified: Power BI Data Analyst Associate (PL-300)
+- 💼 2 Years 2 Months of Retail Operations Apprenticeship Experience
 - 📊 Focused on Data Analytics, Business Intelligence & Reporting
 - 🔍 Interested in solving business problems through data
 - 🚀 Continuously learning and building practical analytics projects
 - 📍 Hyderabad, India
 
 **My approach:** Understand the business problem → Explore the data → Find insights → Communicate the story.
+
+---
+
+## 💼 Professional Experience
+
+### MedPlus Health Services Limited
+**Retail Operations Apprentice | February 2024 – March 2026**
+
+2 Years 2 Months | Three Roles
+
+**1. Retail Team Leader**
+*January 2026 – March 2026*
+
+- Coordinated daily store operations and supported a team of five members.
+- Monitored operational performance, sales targets, and KPI reports.
+- Supported staff scheduling, attendance, and workload distribution.
+- Ensured SOP compliance and smooth day-to-day store activities.
+- Handled customer concerns and supported operational issue resolution.
+
+**2. Retail Sales Executive**
+*January 2025 – December 2025*
+
+- Managed retail sales activities and assisted customers with product requirements.
+- Monitored sales performance and supported achievement of store targets.
+- Maintained product availability through stock monitoring and replenishment.
+- Assisted with inventory checks, expiry tracking, and damaged stock management.
+- Supported merchandising and product display standards.
+
+**3. Store Cashier & Merchandising Operations**
+*February 2024 – December 2024*
+
+- Processed customer transactions through POS billing systems.
+- Handled cash, card, and digital payment transactions.
+- Performed cash reconciliation and supported billing accuracy.
+- Monitored physical stock against system inventory.
+- Assisted with stock audits, returns, and daily store operations.
+
+**Experience gained:** Retail Operations | Sales & Billing | Inventory Management | Cash Reconciliation | KPI Reporting | Customer Service | Team Coordination | Operational Analysis
 
 ---
 
@@ -56,7 +92,7 @@ My journey combines hands-on retail operations experience with analytical thinki
 ### Tools & Technologies
 
 <p>
-<img src="https://img.shields.io/badge/Power%20Query-2D6B45?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20Query-2D6B45?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MySQL%20Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/DAX%20Studio-0078D4?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Power%20BI%20Report%20Builder-0078D4?style=for-the-badge"/>
@@ -165,20 +201,4 @@ I'm always interested in connecting with professionals, recruiters, analysts, an
 <p align="center">
 <a href="https://www.linkedin.com/in/om-prakash-cinenkanolu/">LinkedIn</a> •
 <a href="https://github.com/Omprakash0009">GitHub</a> •
-<a href="https://captainviz.com/developer/omprakash-cinenkanolu">Portfolio</a> •
-<a href="mailto:omprakashmudiraj09@gmail.com">Email</a>
-</p>
-
-<p align="center">
-📧 <b>omprakashmudiraj09@gmail.com</b><br/>
-📱 <b>+91 9392786831</b><br/>
-📍 Hyderabad, Telangana, India
-</p>
-
-<div align="center">
-
-### "Good decisions start with good data."
-
-⭐ Thanks for visiting my profile!
-
-</div>
+<a href="https://captainviz.com/developer/omprakash
