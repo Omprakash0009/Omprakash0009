@@ -1,225 +1,350 @@
-&#x20;\<div align="center">
+<div align="center">
 
 # OM PRAKASH CINENKANOLU
 
-### DATA ANALYST  |  BUSINESS INTELLIGENCE  |  POWER BI
+### DATA ANALYST · BUSINESS INTELLIGENCE · POWER BI
 
-**From operational detail to decision-ready insight.**
+**Turning business data into decision-ready insights.**
 
-I turn business data into structured analysis, meaningful KPIs and clear reporting that supports better decisions.
+I work at the intersection of business understanding, data analysis and visual storytelling — transforming raw information into meaningful insights and structured reporting.
 
-\<br>
+<br>
 
-\<a href="[https://www.linkedin.com/in/om-prakash-cinenkanolu/](https://www.linkedin.com/in/om-prakash-cinenkanolu/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />\</a>
-\<a href="[https://github.com/Omprakash0009](https://github.com/Omprakash0009)">\<img src="[https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square\&logo=github\&logoColor=white)" />\</a>
-\<a href="[https://captainviz.com/developer/omprakash-cinenkanolu](https://captainviz.com/developer/omprakash-cinenkanolu)">\<img src="[https://img.shields.io/badge/Portfolio-Explore-555555?style=flat-square&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-555555?style=flat-square\&logo=googlechrome\&logoColor=white)" />\</a>
-\<img src="[https://img.shields.io/badge/Microsoft_Certified-PL--300-0078D4?style=flat-square&logo=microsoftpowerbi&logoColor=white](https://img.shields.io/badge/Microsoft_Certified-PL--300-0078D4?style=flat-square\&logo=microsoftpowerbi\&logoColor=white)" />
+<a href="https://www.linkedin.com/in/om-prakash-cinenkanolu/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/Omprakash0009">
+  <img src="https://img.shields.io/badge/GitHub-Explore_Projects-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
+<a href="https://captainviz.com/developer/omprakash-cinenkanolu">
+  <img src="https://img.shields.io/badge/Portfolio-View_Portfolio-555555?style=flat-square&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://learn.microsoft.com/en-us/credentials/certifications/power-bi-data-analyst-associate/">
+  <img src="https://img.shields.io/badge/Microsoft_Certified-PL--300-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
+</a>
 
-\</div>
+</div>
 
 ---
 
-## 01. A little about my work
+## 01 / PROFILE
 
-I'm a Data Analytics professional with a background in retail operations and a strong focus on Business Intelligence, reporting and data-driven decision support.
+I'm a Data Analyst focused on Business Intelligence, analytical reporting and data-driven decision-making.
 
-My work revolves around understanding how businesses operate, preparing data, developing meaningful metrics and presenting findings in a way that people can actually use.
+My approach to analytics starts with understanding the business problem, examining the underlying data, validating information and building reports that communicate what the numbers actually mean.
 
-I bring two perspectives to analytics:
+I bring together two complementary perspectives:
 
-- **Business perspective:** 2 years and 2 months of retail operations experience at MedPlus, including inventory, billing accuracy, operational reporting, performance monitoring and team coordination.
-- **Technical perspective:** Hands-on project experience with Power BI, SQL, Excel, DAX, Power Query and data modelling.
+- **Business understanding:** 2 years and 2 months of retail operations experience at MedPlus, covering inventory management, transaction accuracy, operational reporting, performance monitoring and team coordination.
+- **Technical analytics:** Hands-on experience developing analytical projects using Power BI, SQL, Excel, DAX, Power Query and data modelling.
 
-I'm particularly interested in the connection between operational performance and analytical reporting: understanding what is happening, identifying why it matters and making the information easier to act on.
+I'm particularly interested in converting operational and commercial data into reliable business information.
 
-> I believe a good dashboard should do more than display numbers. It should make the business situation easier to understand.
+> Good analytics is not about showing more numbers. It is about making the important numbers easier to understand.
 
-## 02. My analytical toolkit
+---
 
-| Area                  | Technologies and capabilities                                         |
-| --------------------- | --------------------------------------------------------------------- |
-| Business Intelligence | Power BI Desktop, Power BI Service                                    |
-| Data Analysis         | SQL, MySQL, Excel                                                     |
-| Data Transformation   | Power Query, data cleaning, ETL                                       |
-| Calculations          | DAX, Excel formulas, calculated measures                              |
-| Data Modelling        | Relationships, dimensional modelling, KPI design                      |
-| Reporting             | Interactive dashboards, Pivot Tables, Power Pivot, business reporting |
-| Analysis              | Sales, finance, customer, product and retail operations analytics     |
+## 02 / TECHNICAL TOOLKIT
 
-### Tools I work with
+<table>
+<tr>
+<td width="50%" valign="top">
 
-\<p> \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=111111)" /> \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=microsoftpowerbi&logoColor=111111](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge\&logo=microsoftpowerbi\&logoColor=111111)" /> \<img src="[https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoftpowerbi&logoColor=white](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge\&logo=microsoftpowerbi\&logoColor=white)" /> \</p>
+### Business Intelligence
 
-## 03. Selected analytical projects
+- Microsoft Power BI Desktop
+- Power BI Service
+- DAX
+- Power Query
+- Data Modelling
+- Row-Level Security
+- Interactive Dashboards
 
-My projects explore different business situations, from sales and financial performance to transportation, public safety and global development indicators.
+</td>
+<td width="50%" valign="top">
 
-### 01 — AdventureWorks | Sales Intelligence Dashboard
+### Data Analysis
+
+- SQL
+- MySQL
+- Microsoft Excel
+- Pivot Tables
+- Power Pivot
+- Data Cleaning
+- Data Validation
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Reporting & Analytics
+
+- KPI Development
+- Business Reporting
+- Sales Analysis
+- Financial Analysis
+- Operational Analytics
+- Customer Analysis
+
+</td>
+<td width="50%" valign="top">
+
+### Analytical Practices
+
+- ETL Processes
+- Star Schema
+- Data Relationships
+- Performance Reporting
+- Trend Analysis
+- Data Visualization
+
+</td>
+</tr>
+</table>
+
+### Tools & Technologies
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=microsoftpowerbi&logoColor=111111" />
+  <img src="https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoftpowerbi&logoColor=white" />
+</p>
+
+---
+
+## 03 / SELECTED PROJECTS
+
+A collection of analytical projects exploring business performance, sales, finance, customer behaviour, operational efficiency and real-world datasets.
+
+### 01. AdventureWorks — Sales Intelligence
 
 **Power BI · DAX · Power Query · Data Modelling**
 
-[View Repository →](https://github.com/Omprakash0009/AdventureWorks)
+[View Project Repository](https://github.com/Omprakash0009/AdventureWorks)
 
-An interactive Business Intelligence solution designed to explore sales, profitability, customer behaviour, product performance and regional trends.
+An interactive Business Intelligence solution developed to analyse sales performance, profitability, customers, products and regional business trends.
 
-**Dashboard metrics:**
+**Key dashboard indicators**
 
-| Metric      | Result |
-| ----------- | -----: |
-| Revenue     | $24.9M |
-| Profit      | $10.5M |
-| Orders      |  25.3K |
-| Return rate |   2.2% |
+| Business Metric | Result |
+|:---|---:|
+| Total Revenue | $24.9M |
+| Total Profit | $10.5M |
+| Total Orders | 25.3K |
+| Return Rate | 2.2% |
+| DAX Measures | 41 |
 
-Focus areas: KPI development, data transformation, relational modelling, customer analysis, product performance and interactive reporting.
+**Key implementations:**
+- Data transformation using Power Query.
+- Star schema data modelling.
+- DAX measures and KPI calculations.
+- Row-Level Security (RLS).
+- Interactive business reporting.
+- Sales, product and customer performance analysis.
 
-### 02 — AtliQ Hardware | Sales & Finance Analytics
+---
+
+### 02. AtliQ Hardware — Sales & Finance Analytics
 
 **Excel · Power Query · Power Pivot · Pivot Tables**
 
-[View Repository →](https://github.com/Omprakash0009/Atliq-Hardware-Sales-Finance-Analytics)
+[View Project Repository](https://github.com/Omprakash0009/Atliq-Hardware-Sales-Finance-Analytics)
 
-An integrated sales and financial reporting project focused on understanding business performance across products, customers, divisions and international markets.
+An integrated analytical reporting project focused on understanding commercial and financial performance across customers, products and business segments.
 
-Key analytical areas:
+**Analytical focus:**
+- Sales performance and customer contribution.
+- Product and division analysis.
+- Financial performance reporting.
+- Profit and loss analysis.
+- Gross margin and profitability trends.
+- Business performance comparisons.
 
-- Product and division performance
-- Customer and market analysis
-- Sales versus target comparisons
-- Profit and loss reporting
-- Gross margin and profitability trends
+---
 
-### 03 — Maven Electronics | Sales Pipeline Analysis
+### 03. Maven Electronics — Sales Opportunity Analysis
 
 **Excel · Pivot Tables · Business Analytics**
 
-[View Repository →](https://github.com/Omprakash0009/Sales-Oppertunities)
+[View Project Repository](https://github.com/Omprakash0009/Sales-Oppertunities)
 
-An analysis of CRM sales opportunity data to understand pipeline progression, sales team performance and revenue contribution.
+An analysis of CRM sales opportunity data to understand pipeline performance, sales conversion and revenue contribution.
 
-| Dataset indicator   |     Result |
-| ------------------- | ---------: |
-| Sales opportunities |      3,512 |
-| Total sales         | 10,005,534 |
-| Average win rate    |        63% |
+**Dataset indicators**
 
-Focus areas: sales funnel analysis, account performance, product contribution and sales agent productivity.
+| Metric | Result |
+|:---|---:|
+| Sales Opportunities | 3,512 |
+| Total Sales | 10,005,534 |
+| Average Win Rate | 63% |
 
-### 04 — LAX | Flight Delay & Cancellation Analysis
+**Analytical focus:**
+- Sales pipeline analysis.
+- Opportunity conversion.
+- Sales representative performance.
+- Account and product contribution.
+- Revenue performance.
 
-**Excel · Data Cleaning · Pivot Tables · Forecasting**
+---
 
-[View Repository →](https://github.com/Omprakash0009/LAX-Flight-Delay-Cancellation-Analysis-)
+### 04. LAX — Flight Delay & Cancellation Analysis
 
-An operational analysis of flight activity at Los Angeles International Airport, examining delays, cancellations and airline performance.
+**Excel · Data Cleaning · Pivot Tables**
 
-| Dataset indicator | Result |
-| ----------------- | -----: |
-| Total flights     |  4,985 |
-| Delayed flights   |    975 |
-| Cancellations     |     52 |
+[View Project Repository](https://github.com/Omprakash0009/LAX-Flight-Delay-Cancellation-Analysis-)
 
-Focus areas: airline performance, delay patterns, cancellation causes and historical flight trends.
+An operational data analysis project exploring flight activity at Los Angeles International Airport.
 
-### 05 — New York City | Traffic Collision Analysis
+**Dataset indicators**
+
+| Metric | Result |
+|:---|---:|
+| Total Flights | 4,985 |
+| Delayed Flights | 975 |
+| Cancelled Flights | 52 |
+
+**Analytical focus:**
+- Airline performance analysis.
+- Flight delay patterns.
+- Cancellation analysis.
+- Historical operational trends.
+- Time-based performance comparisons.
+
+---
+
+### 05. New York City — Traffic Collision Analysis
 
 **Excel · Data Analysis · Trend Reporting**
 
-[View Repository →](https://github.com/Omprakash0009/NewYork-City-Collisions)
+[View Project Repository](https://github.com/Omprakash0009/NewYork-City-Collisions)
 
-An analysis of NYC traffic collision records to identify patterns across time, contributing factors and accident frequency.
+An exploratory analysis of New York City traffic collision records to identify trends and patterns across time and contributing factors.
 
-**236,538 collision records analysed.**
+**Dataset:** 236,538 collision records.
 
-Focus areas:
+**Analytical focus:**
+- Monthly and seasonal trends.
+- Weekly and hourly patterns.
+- Contributing collision factors.
+- Data summarization.
+- Public-safety data exploration.
 
-- Monthly and seasonal patterns
-- Weekly and hourly trends
-- Contributing factors
-- Data summaries to support public-safety analysis
+---
 
-### 06 — World Development | WHO Data Visualization
+### 06. World Development — WHO Data Visualization
 
 **Excel · Data Visualization · Analytical Reporting**
 
-[View Repository →](https://github.com/Omprakash0009/World-Development-WHO)
+[View Project Repository](https://github.com/Omprakash0009/World-Development-WHO)
 
-A data visualization project exploring global development indicators from 2000–2021.
+A data visualization project exploring global development and healthcare indicators across countries from 2000–2021.
 
-Focus areas:
-
-- Life expectancy across countries
-- Health expenditure per capita
-- Regional and country comparisons
-- Relationships between healthcare spending and life expectancy
-- Trend and distribution analysis
+**Analytical focus:**
+- Life expectancy comparisons.
+- Healthcare expenditure analysis.
+- Country-level comparisons.
+- Regional development patterns.
+- Historical trend analysis.
 
 ---
 
-## 04. Professional foundation
+## 04 / PROFESSIONAL EXPERIENCE
 
-**MedPlus Health Services Limited**
-*Retail Operations Apprenticeship | February 2024 – March 2026*
+### MedPlus Health Services Limited
+
+**Retail Operations Apprenticeship | February 2024 – March 2026**
 
 Progressed through three operational responsibilities:
 
-- In-Store Cashiering & Merchandising Operations — February–December 2024
-- Retail Sales Executive — January–December 2025
-- Retail Team Leader — January–March 2026
+| Period | Responsibility |
+|:---|:---|
+| Feb – Dec 2024 | In-Store Cashiering & Merchandising Operations |
+| Jan – Dec 2025 | Retail Sales Executive |
+| Jan – Mar 2026 | Retail Team Leader |
 
-My operational responsibilities included billing and payment reconciliation, inventory monitoring, stock discrepancy identification, replenishment, expiry and return management, operational reporting, customer support and team coordination.
+**Operational exposure:**
 
-This experience shaped how I approach analytical problems: understand the process first, validate the information and then focus on the numbers that matter.
+- Billing operations and payment reconciliation.
+- Physical and system inventory verification.
+- Stock discrepancy identification and resolution.
+- Stock replenishment and cycle counts.
+- Expiry, damaged and returned stock monitoring.
+- Operational reporting and performance tracking.
+- Customer support and issue resolution.
+- Team coordination and SOP compliance.
 
-## 05. Certification & professional learning
-
-**Microsoft**
-
-- Microsoft Certified: Power BI Data Analyst Associate (PL-300)
-
-**Maven Analytics**
-
-- Microsoft Power BI Desktop for Business Intelligence
-- SQL for Data Analysis: Beginner MySQL BI
-- Microsoft Excel: Modern Excel
-
-**Professional Development**
-
-- McKinsey.org Forward Program
-
-## 06. Education
-
-**Bachelor of Business Administration (BBA)**
-Retail Operations — Osmania University
-
-CGPA: 8.13 / 10
+This experience gives me a practical understanding of how operational processes generate business data and why accurate reporting matters.
 
 ---
 
-## 07. What I'm focused on
+## 05 / CERTIFICATIONS & LEARNING
 
-I'm continuously developing my analytical capabilities, particularly in:
+### Microsoft
 
-- Building reliable and interactive Power BI reports.
-- Writing effective SQL queries for business analysis.
-- Improving data quality and transformation workflows.
-- Developing meaningful KPIs and reporting structures.
-- Connecting operational activities with measurable business performance.
+- Microsoft Certified: Power BI Data Analyst Associate — **PL-300**
 
-**Areas of interest:** Data Analytics · Business Intelligence · Power BI · Reporting & MIS · Operations Analytics · Business Analysis.
+### Maven Analytics
 
-## 08. Let's connect
+- Microsoft Power BI Desktop for Business Intelligence.
+- SQL for Data Analysis: Beginner MySQL BI.
+- Microsoft Excel: Modern Excel.
 
-I'm open to connecting with analytics professionals, recruiters, BI developers and people working on practical data projects.
+### Professional Development
 
-\<p> \<a href="mailto\:omprakashmudiraj09\@gmail.com">Email\</a> · \<a href="[https://www.linkedin.com/in/om-prakash-cinenkanolu/](https://www.linkedin.com/in/om-prakash-cinenkanolu/)">LinkedIn\</a> · \<a href="[https://github.com/Omprakash0009](https://github.com/Omprakash0009)">GitHub\</a> · \<a href="[https://captainviz.com/developer/omprakash-cinenkanolu](https://captainviz.com/developer/omprakash-cinenkanolu)">Portfolio\</a> \</p>
+- McKinsey.org Forward Program.
 
 ---
 
-\<div align="center">
+## 06 / EDUCATION
+
+**Bachelor of Business Administration (BBA)**  
+Specialization: Retail Operations  
+Osmania University
+
+**CGPA:** 8.13 / 10
+
+---
+
+## 07 / CURRENT ANALYTICAL INTERESTS
+
+Areas I'm continuously developing and exploring:
+
+- Advanced Power BI reporting and dashboard development.
+- SQL-based business data analysis.
+- Data transformation and modelling.
+- DAX calculations and KPI development.
+- Reporting automation and performance optimization.
+- Sales, finance and operations analytics.
+- Business Intelligence and decision support.
+
+**Professional interests:** Data Analyst · Business Analyst · Power BI Analyst · MIS Analyst · Reporting Analyst · Business Intelligence Analyst.
+
+---
+
+## 08 / LET'S CONNECT
+
+I welcome opportunities to connect with people working in Data Analytics, Business Intelligence, reporting and business operations.
+
+<div align="center">
+
+<a href="mailto:omprakashmudiraj09@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/om-prakash-cinenkanolu/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://captainviz.com/developer/omprakash-cinenkanolu">
+  <img src="https://img.shields.io/badge/Portfolio-Explore-333333?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<br><br>
 
 **OM PRAKASH CINENKANOLU**
 
 *Business context. Reliable data. Meaningful insights.*
 
-\</div>
+</div>
